@@ -52,8 +52,8 @@ There are **no third-party dependencies**. `Package.swift` lists no external pac
 Get the code and move into the project folder (the folder that contains `Package.swift`):
 
 ```bash
-git clone https://github.com/Lightray2005/Unit-Converter_1.git
-cd Unit-Converter_1
+git clone https://github.com/Lightray2005/Unit-Converter.git
+cd Unit-Converter
 ```
 
 Build it with Swift Package Manager:
